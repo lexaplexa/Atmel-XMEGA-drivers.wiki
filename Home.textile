@@ -5,7 +5,7 @@ h1. Recommended project folder structure
 * \conf
 ** conf_board.h
 ** conf_multitask.h
-** conf_<name>.h
+** conf_(name).h
 * \core
 ** \drivers
 ** \extensions
