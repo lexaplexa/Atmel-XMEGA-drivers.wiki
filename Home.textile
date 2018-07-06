@@ -8,6 +8,7 @@ h1. Recommended project folder structure
 ** conf_(name).h
 * \core
 ** \drivers
+** \exceptions
 ** \extensions
 ** \multitask
 ** \tasks
