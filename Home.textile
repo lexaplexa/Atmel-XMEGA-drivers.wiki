@@ -1,0 +1,14 @@
+h1. Recommended project folder structure  
+* \app
+** \tasks
+** app.h
+* \conf
+** conf_board.h
+** conf_multitask.h
+** conf_<name>.h
+* \core
+** \drivers
+** \extensions
+** \multitask
+** \tasks
+** core.h
